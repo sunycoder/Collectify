@@ -6,6 +6,51 @@
       "minHostVersion": "5.7.22",
       "platforms": [
         "win32",
+        "darwin"
+      ],
+      "id": "collectify.network-monitor",
+      "name": "网络监控",
+      "description": "逐程序网络看板、全局网速悬浮球、历史、测速和诊断。",
+      "version": "1.0.10",
+      "apiVersion": 1,
+      "size": 3395739,
+      "details": {
+        "features": [
+          "在同一张表查看全部程序和空闲进程，按 PID 搜索、分组、排序并选择显示列",
+          "全局网速悬浮球、应用排行、历史账单与分时回放",
+          "按需测速、网关与 DNS 诊断、异常提醒和 Windows 上传限速规则"
+        ],
+        "limitations": [
+          "Windows 逐进程收发需要 ETW 权限。权限不足时仍可查看全部程序与网卡总量。",
+          "Windows QoS 规则只限制上传。macOS 尚无应用限速服务。",
+          "网卡统计可能同时包含物理接口和虚拟接口。历史仅覆盖监控启用期间。"
+        ],
+        "permissions": [
+          "native"
+        ],
+        "verification": [
+          {
+            "platform": "win32",
+            "status": "local",
+            "date": "2026-11-30",
+            "scope": "签名包安装、普通权限采集、程序列表、悬浮窗、真实测速与诊断。"
+          },
+          {
+            "platform": "darwin",
+            "status": "unverified",
+            "date": "2026-11-30",
+            "scope": "已通过 netstat 和 nettop 格式用例，尚未真机验证。"
+          }
+        ]
+      },
+      "iconData": "data:image/svg+xml;base64,PCEtLSBAbGljZW5zZSBsdWNpZGUtc3RhdGljIHYwLjQ2OC4wIC0gSVNDIC0tPgo8c3ZnCiAgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtYWN0aXZpdHkiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSIyNCIKICBoZWlnaHQ9IjI0IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iY3VycmVudENvbG9yIgogIHN0cm9rZS13aWR0aD0iMiIKICBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKPgogIDxwYXRoIGQ9Ik0yMiAxMmgtMi40OGEyIDIgMCAwIDAtMS45MyAxLjQ2bC0yLjM1IDguMzZhLjI1LjI1IDAgMCAxLS40OCAwTDkuMjQgMi4xOGEuMjUuMjUgMCAwIDAtLjQ4IDBsLTIuMzUgOC4zNkEyIDIgMCAwIDEgNC40OSAxMkgyIiAvPgo8L3N2Zz4K",
+      "sha256": "bdcdbb9eb990cd1bca6752e1d84730049cf263296282a343e721970a9a4b636d",
+      "url": "https://github.com/sunycoder/Collectify-releases/releases/download/plugin-collectify.network-monitor-v1.0.10/collectify.network-monitor-1.0.10.collectify-plugin"
+    },
+    {
+      "minHostVersion": "5.7.22",
+      "platforms": [
+        "win32",
         "darwin",
         "linux"
       ],
